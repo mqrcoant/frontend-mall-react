@@ -3,6 +3,7 @@ import Header from "./pages/header/Header";
 import Dashboard from './pages/dashboard/Dashboard';
 import NoMatch from './pages/noMatch/NoMatch';
 import { Routes, Route } from 'react-router-dom';
+import PostLocal from "./pages/local/PostLocal";
 
 function App() {
   return (
@@ -10,6 +11,7 @@ function App() {
       <Header />
       <Routes>
         <Route path="/" element={<Dashboard />} />
+          <Route path="/postlocal" element={<PostLocal />} />
         <Route path="*" element={<NoMatch />} />
       </Routes>
     </>
